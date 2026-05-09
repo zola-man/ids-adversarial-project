@@ -1,0 +1,6 @@
+Epsilon,Attack Detection Rate (%),Drop from Baseline (%)
+0.0,61.7,0.0
+0.1,54.63,7.07
+0.2,50.32,11.38
+0.4,33.9,27.8
+0.5,17.45,44.25
